@@ -1,0 +1,12 @@
+* text=auto
+
+*.cs text
+*.shader text
+*.cginc text
+*.hlsl text
+
+*.png binary
+*.jpg binary
+*.wav binary
+*.mp3 binary
+*.fbx binary
